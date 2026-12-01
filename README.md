@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0509-fibonacci-number) |
+| [1201-ugly-number-iii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1201-ugly-number-iii) |
 | [1903-largest-odd-number-in-string](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1903-largest-odd-number-in-string) |
 | [1922-count-good-numbers](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1922-count-good-numbers) |
 | [2235-add-two-integers](https://github.com/mansiWagh88/LeetCode-journey/tree/master/2235-add-two-integers) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1201-ugly-number-iii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1539-kth-missing-positive-number) |
@@ -342,4 +344,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/mansiWagh88/LeetCode-journey/tree/master/2778-sum-of-squares-of-special-elements) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
