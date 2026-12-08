@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1903-largest-odd-number-in-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mansiWagh88/LeetCode-journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2409-count-days-spent-together](https://github.com/mansiWagh88/LeetCode-journey/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/mansiWagh88/LeetCode-journey/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mansiWagh88/LeetCode-journey/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mansiWagh88/LeetCode-journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/mansiWagh88/LeetCode-journey/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3665-twisted-mirror-path-count](https://github.com/mansiWagh88/LeetCode-journey/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/mansiWagh88/LeetCode-journey/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -294,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1903-largest-odd-number-in-string](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1903-largest-odd-number-in-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mansiWagh88/LeetCode-journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/mansiWagh88/LeetCode-journey/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Trie
 |  |
