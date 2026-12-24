@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1201-ugly-number-iii) |
 | [1903-largest-odd-number-in-string](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1903-largest-odd-number-in-string) |
@@ -470,4 +471,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0042-trapping-rain-water) |
 | [2104-sum-of-subarray-ranges](https://github.com/mansiWagh88/LeetCode-journey/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
