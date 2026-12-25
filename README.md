@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1201-ugly-number-iii) |
 | [1903-largest-odd-number-in-string](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1903-largest-odd-number-in-string) |
 | [1922-count-good-numbers](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1922-count-good-numbers) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0136-single-number) |
+| [0672-bulb-switcher-ii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0672-bulb-switcher-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/mansiWagh88/LeetCode-journey/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Hash Table
 |  |
@@ -394,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1992-find-all-groups-of-farmland) |
@@ -429,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/mansiWagh88/LeetCode-journey/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/mansiWagh88/LeetCode-journey/tree/master/1992-find-all-groups-of-farmland) |
